@@ -1,0 +1,6 @@
+RFI_CANARY_START_venus_20250827
+This is a harmless RFI inclusion test file.
+Generated: 2025‑08‑27T20:55Z
+If you see this block in a target response, the file was included.
+RFI_CANARY_END_venus_20250827
+
